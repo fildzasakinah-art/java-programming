@@ -1,0 +1,14 @@
+package materi5_operator;
+import java.util.Scanner;
+
+public class OperatorLogika6 {
+    static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+
+        System.out.println("Inpputkan NIS: ");
+        int nis = input.nextInt();
+
+        boolean luluskah = (nis == 1001) || (nis == 1002) || (nis == 1003) || (nis == 1004);
+        System.out.println("Luluskah: " + luluskah);
+    }
+}
